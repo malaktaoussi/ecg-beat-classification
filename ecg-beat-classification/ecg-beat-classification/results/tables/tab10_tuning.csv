@@ -1,0 +1,6 @@
+model,best params,CV F1 (DS1),fit time (s)
+Logistic Regression,{'C': 0.01},0.5540994543456328,0.49616479873657227
+SVM (RBF),"{'C': 1, 'gamma': 'scale'}",0.6069518496464039,29.179619073867798
+k-NN,{'n_neighbors': 45},0.5611153014471513,1.9114646911621094
+Random Forest,{'min_samples_leaf': 50},0.6117065619166027,72.44386625289917
+Gradient Boosting,"{'learning_rate': 0.05, 'max_leaf_nodes': 15}",0.5662098940533569,19.129679918289185

@@ -1,0 +1,3 @@
+comparison,beats only expert-model correct,beats only other correct,chi2,p-value
+Expert vs Cluster-then-label (384 labels),1194,2068,233.63856529736358,0.0
+Expert vs K-means k=2 (0 labels),11400,4386,3115.5561256809833,0.0

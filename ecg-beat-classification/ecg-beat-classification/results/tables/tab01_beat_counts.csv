@@ -1,0 +1,14 @@
+symbol,DS1 (train),DS2 (test),AAMI class,binary label
+N,38067,36411,N,normal
+L,3947,4122,N,abnormal
+R,3778,3472,N,abnormal
+V,3683,3218,V,abnormal
+A,809,1735,S,abnormal
+F,414,388,F,abnormal
+E,105,1,V,abnormal
+a,100,50,S,abnormal
+J,32,51,S,abnormal
+j,16,213,N,abnormal
+e,16,0,N,abnormal
+S,2,0,S,abnormal
+Total,50969,49661,,
